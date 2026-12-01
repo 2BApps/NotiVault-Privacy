@@ -546,7 +546,6 @@
             <li><strong>Post Notifications (<code>POST_NOTIFICATIONS</code> — Optional):</strong> Used to display instant local alerts when one of your tracked Keyword Radar terms appears, and—when enabled—a privacy-safe status-bar alert when a deleted message is captured (without exposing message content or sender names).</li>
             <li><strong>Vibration (<code>VIBRATE</code>) &amp; System Sound Picker:</strong> Used to play custom haptic rhythms and synthesized or user-selected device notification tones (via Android’s official <code>RingtoneManager</code> picker, without storage permissions) for VIP contacts, Keyword Radar, or deleted message alerts.</li>
             <li><strong>Boot &amp; Background Continuity (<code>RECEIVE_BOOT_COMPLETED</code> / <code>WAKE_LOCK</code>):</strong> Used to restore the local notification listener cleanly after your device restarts so continuous archiving continues without interruption.</li>
-            <li><strong>Biometric Unlock (Optional — System Prompt):</strong> When enabled for Secret Vault, authentication is handled directly by Android’s secure system biometric prompt. NotiVault never accesses or stores your fingerprint or facial biometric data.</li>
             <li><strong>App Icon &amp; Label Resolution (<code>LAUNCHER</code> Package Queries):</strong> Used strictly on-device to display the correct app icon and name next to each captured notification. Your installed application list is never collected, analyzed, or transmitted.</li>
         </ul>
     </section>
@@ -561,7 +560,7 @@
             <li><strong>Deleted Messages &amp; Ghost Chats:</strong> Organize captured notifications by contact or group, view messages without triggering read receipts, and display recovered deleted messages.</li>
             <li><strong>Notification Vault:</strong> Categorize banking, delivery, one-time passcode (OTP), and system notifications in a searchable local timeline.</li>
             <li><strong>Media Vault:</strong> Temporarily stage incoming photos, videos, voice notes, and documents from user-approved SAF folders for up to 72 hours (within a bounded local quota) for unseen preview, and move them to Recovered if deleted by the sender.</li>
-            <li><strong>Secret Vault:</strong> Protect selected chats behind a locally hashed 4-digit PIN (and optional system biometric unlock) and hide them from main lists, analytics, Keyword Radar, and Custom Alerts.</li>
+            <li><strong>Secret Vault:</strong> Protect selected chats behind a locally hashed 4-digit PIN and hide them from main lists, analytics, Keyword Radar, and Custom Alerts.</li>
             <li><strong>Chat &amp; Deletion Analytics:</strong> Compute weekly and monthly activity and deletion insights purely from your local SQLite database.</li>
             <li><strong>Keyword Radar &amp; Custom Sound/Vibration:</strong> Trigger local instant alerts, built-in studio chimes, selected system ringtones, and haptic rhythms for your configured rules.</li>
         </ul>
@@ -592,6 +591,7 @@
         </div>
         <ul>
             <li><strong>Zero Tracking &amp; Zero Ads in Current Release:</strong> The current release of NotiVault (v1.0) does not integrate any third-party advertising SDKs, analytics trackers, or external crash/telemetry upload services, and transmits zero user data off your device.</li>
+            <li><strong>Google Play In-App Review API:</strong> NotiVault uses Google’s official Play In-App Review library to let you optionally submit a Play Store rating inside the App. This dialog is handled directly by Google Play; 2BApps collects or receives no personal data from it.</li>
             <li><strong>Google Play Billing (Optional Future PRO Upgrades):</strong> If optional PRO subscriptions or one-time upgrades are offered in future releases, payments are processed solely by Google Play. 2BApps never receives or stores your payment card or financial details.</li>
             <li><strong>Advertising Services (Future Free-Tier Notice):</strong> If standard third-party advertising (such as Google AdMob) is introduced in the free tier in a future update, this Privacy Policy and the Google Play Data Safety section will be updated beforehand. Even in that event, your private notifications, messages, and media will never be accessed by or shared with any advertising network.</li>
         </ul>
