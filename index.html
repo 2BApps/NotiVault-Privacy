@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NotiVault — Privacy Policy | 2BApps</title>
+    <meta name="description" content="Official Privacy Policy for NotiVault (com.twobapps.notivault) by 2BApps. 100% on-device notification archive, deleted message & media recovery, and personalized alerts with zero external servers.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="NotiVault — Privacy Policy | 2BApps">
+    <meta property="og:description" content="Privacy-first, 100% on-device Android notification archive and recovery utility developed by 2BApps.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg-primary: #0B101B;
+            --bg-secondary: #121826;
+            --bg-card: #161E2E;
+            --bg-subtle: rgba(14, 181, 139, 0.08);
+            --border: rgba(148, 163, 184, 0.14);
+            --border-accent: rgba(14, 181, 139, 0.28);
+            --text-primary: #F1F5F9;
+            --text-secondary: #CBD5E1;
+            --text-muted: #94A3B8;
+            --accent: #0EB58B;
+            --accent-bright: #2DD4BF;
+            --accent-soft: #A7F3D0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.72;
+            min-height: 100vh;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .bg-glow {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 0;
+            background:
+                radial-gradient(ellipse 60% 45% at 20% 0%, rgba(14, 181, 139, 0.10), transparent 60%),
+                radial-gradient(ellipse 50% 40% at 85% 15%, rgba(45, 212, 191, 0.06), transparent 55%);
+        }
+
+        /* Sticky Header */
+        .header {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background: rgba(11, 16, 27, 0.86);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .header-inner {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 14px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 11px;
+            text-decoration: none;
+            color: var(--text-primary);
+        }
+
+        .brand-icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            background: linear-gradient(135deg, #0EB58B 0%, #059669 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 16px rgba(14, 181, 139, 0.28);
+            flex-shrink: 0;
+        }
+
+        .brand-icon svg {
+            width: 20px;
+            height: 20px;
+            color: #FFFFFF;
+        }
+
+        .brand-title {
+            font-size: 17px;
+            font-weight: 800;
+            letter-spacing: -0.3px;
+            line-height: 1.15;
+        }
+
+        .brand-sub {
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--text-muted);
+            letter-spacing: 0.3px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .nav-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 6px 13px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 600;
+            text-decoration: none;
+            color: var(--text-secondary);
+            border: 1px solid var(--border);
+            background: rgba(255, 255, 255, 0.02);
+            transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+        }
+
+        .nav-pill:hover {
+            border-color: var(--border-accent);
+            color: #FFFFFF;
+            background: var(--bg-subtle);
+        }
+
+        .nav-pill.active {
+            color: #FFFFFF;
+            border-color: var(--border-accent);
+            background: rgba(14, 181, 139, 0.18);
+        }
+
+        /* Hero */
+        .hero {
+            position: relative;
+            z-index: 1;
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 48px 20px 28px;
+            text-align: center;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 6px 14px;
+            border-radius: 999px;
+            background: var(--bg-subtle);
+            border: 1px solid var(--border-accent);
+            color: var(--accent-bright);
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+            margin-bottom: 18px;
+        }
+
+        .hero h1 {
+            font-size: 34px;
+            font-weight: 800;
+            letter-spacing: -0.7px;
+            color: #FFFFFF;
+            margin-bottom: 12px;
+            line-height: 1.2;
+        }
+
+        .hero h1 span {
+            color: var(--accent-bright);
+        }
+
+        .hero-subtitle {
+            max-width: 640px;
+            margin: 0 auto 18px;
+            font-size: 15.5px;
+            color: var(--text-secondary);
+        }
+
+        .meta-bar {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px 18px;
+            padding: 10px 18px;
+            border-radius: 12px;
+            background: var(--bg-secondary);
+            border: 1px solid var(--border);
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+
+        .meta-bar strong {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        .meta-bar code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 12.5px;
+            color: var(--accent-soft);
+            background: rgba(14, 181, 139, 0.12);
+            padding: 2px 7px;
+            border-radius: 6px;
+        }
+
+        /* Highlights */
+        .highlights {
+            position: relative;
+            z-index: 1;
+            max-width: 860px;
+            margin: 12px auto 28px;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+        }
+
+        .highlight-card {
+            background: rgba(14, 181, 139, 0.07);
+            border: 1px solid var(--border-accent);
+            border-radius: 14px;
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .highlight-icon {
+            width: 30px;
+            height: 30px;
+            border-radius: 8px;
+            background: rgba(14, 181, 139, 0.16);
+            color: var(--accent-bright);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .highlight-icon svg {
+            width: 17px;
+            height: 17px;
+        }
+
+        .highlight-card h3 {
+            font-size: 14px;
+            font-weight: 700;
+            color: #FFFFFF;
+        }
+
+        .highlight-card p {
+            font-size: 13.2px;
+            color: var(--accent-soft);
+            line-height: 1.55;
+        }
+
+        /* Main Sections */
+        .container {
+            position: relative;
+            z-index: 1;
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 0 20px 72px;
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .section-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 26px 28px;
+        }
+
+        .section-head {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 14px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid rgba(148, 163, 184, 0.10);
+        }
+
+        .section-num {
+            width: 28px;
+            height: 28px;
+            border-radius: 8px;
+            background: rgba(14, 181, 139, 0.16);
+            border: 1px solid var(--border-accent);
+            color: var(--accent-bright);
+            font-size: 13px;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .section-card h2 {
+            font-size: 18px;
+            font-weight: 700;
+            color: #FFFFFF;
+            letter-spacing: -0.2px;
+        }
+
+        .section-card p {
+            font-size: 14.8px;
+            color: var(--text-secondary);
+            margin-bottom: 12px;
+        }
+
+        .section-card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .section-card ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 8px;
+        }
+
+        .section-card li {
+            position: relative;
+            padding-left: 18px;
+            font-size: 14.5px;
+            color: var(--text-secondary);
+        }
+
+        .section-card li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 10px;
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--accent);
+        }
+
+        .section-card li strong {
+            color: #FFFFFF;
+            font-weight: 600;
+        }
+
+        .callout {
+            margin-top: 14px;
+            padding: 14px 16px;
+            border-radius: 12px;
+            background: rgba(14, 181, 139, 0.08);
+            border: 1px solid var(--border-accent);
+            font-size: 14px;
+            color: var(--accent-soft);
+        }
+
+        .callout strong {
+            color: #FFFFFF;
+        }
+
+        /* Contact Card */
+        .contact-card {
+            background: linear-gradient(135deg, rgba(14, 181, 139, 0.12) 0%, rgba(22, 30, 46, 0.96) 100%);
+            border-color: var(--border-accent);
+        }
+
+        .contact-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            margin-top: 14px;
+            padding: 11px 18px;
+            border-radius: 11px;
+            background: var(--accent);
+            color: #06281F;
+            font-size: 14.5px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: transform 0.15s ease, background 0.15s ease;
+        }
+
+        .contact-btn:hover {
+            background: var(--accent-bright);
+            transform: translateY(-1px);
+        }
+
+        .contact-btn svg {
+            width: 18px;
+            height: 18px;
+        }
+
+        /* Footer */
+        .footer {
+            position: relative;
+            z-index: 1;
+            border-top: 1px solid var(--border);
+            padding: 28px 20px 40px;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 13px;
+        }
+
+        .footer-links {
+            margin-top: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .footer a {
+            color: var(--accent-bright);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 720px) {
+            .highlights {
+                grid-template-columns: 1fr;
+            }
+            .hero {
+                padding-top: 34px;
+            }
+            .hero h1 {
+                font-size: 26px;
+            }
+            .section-card {
+                padding: 20px 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="bg-glow"></div>
+
+<header class="header">
+    <div class="header-inner">
+        <a href="./index.html" class="brand">
+            <div class="brand-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/>
+                </svg>
+            </div>
+            <div>
+                <div class="brand-title">NotiVault</div>
+                <div class="brand-sub">by 2BApps</div>
+            </div>
+        </a>
+        <nav class="nav-links" aria-label="Document navigation">
+            <a href="./index.html" class="nav-pill active">Privacy Policy</a>
+            <a href="./terms.html" class="nav-pill">Terms of Use</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-badge">100% On-Device Privacy</div>
+    <h1><span>NotiVault</span> — Privacy Policy</h1>
+    <p class="hero-subtitle">NotiVault is a privacy-first, 100% on-device Android notification archive, deleted message &amp; media recovery, and personalized alerts utility developed by 2BApps.</p>
+    <div class="meta-bar">
+        <span><strong>Developer:</strong> 2BApps</span>
+        <span><strong>Package:</strong> <code>com.twobapps.notivault</code></span>
+        <span><strong>Last Updated:</strong> December 1, 2026</span>
+    </div>
+</section>
+
+<section class="highlights" aria-label="Key privacy commitments">
+    <div class="highlight-card">
+        <div class="highlight-icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z"/>
+            </svg>
+        </div>
+        <h3>100% On-Device Processing</h3>
+        <p>Notifications, chats, media, Secret Vault data, and analytics remain strictly on your phone.</p>
+    </div>
+    <div class="highlight-card">
+        <div class="highlight-icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15a4.5 4.5 0 004.5 4.5H18a3.75 3.75 0 001.332-7.257 3 3 0 00-3.758-3.848 5.25 5.25 0 00-10.233 2.33A4.502 4.502 0 002.25 15z"/>
+            </svg>
+        </div>
+        <h3>Zero External Servers</h3>
+        <p>We operate no cloud servers. Your messages, notifications, and media files are never uploaded or backed up off-device.</p>
+    </div>
+    <div class="highlight-card">
+        <div class="highlight-icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14.74 9l-.346 9m-4.788 0L9.26 9m9.968-3.21c.342.052.682.107 1.022.166m-1.022-.165L18.16 19.673a2.25 2.25 0 01-2.244 2.077H8.084a2.25 2.25 0 01-2.244-2.077L4.772 5.79m14.456 0a48.108 48.108 0 00-3.478-.397m-12 .562c.34-.059.68-.114 1.022-.165m0 0a48.11 48.11 0 013.478-.397m7.5 0v-.916c0-1.18-.91-2.164-2.09-2.201a51.964 51.964 0 00-3.32 0c-1.18.037-2.09 1.022-2.09 2.201v.916m7.5 0a48.667 48.667 0 00-7.5 0"/>
+            </svg>
+        </div>
+        <h3>Full User Control</h3>
+        <p>Permanently delete any record inside the App anytime, revoke any Android permission, or uninstall to erase everything.</p>
+    </div>
+</section>
+
+<main class="container">
+
+    <section class="section-card">
+        <div class="section-head">
+            <span class="section-num">1</span>
+            <h2>Introduction &amp; Scope</h2>
+        </div>
+        <p>This Privacy Policy transparently explains how <strong>2BApps</strong> (“we”, “us”, “our”) handles and protects your information when you use <strong>NotiVault</strong> (Android package <code>com.twobapps.notivault</code>, referred to as “the App”).</p>
+        <p>NotiVault is designed from the ground up as a privacy-first, offline-first utility for local notification archiving, deleted message and media recovery, and personalized sound/vibration alerts. We do not collect, transmit, or store your personal data on external servers.</p>
+    </section>
+
+    <section class="section-card">
+        <div class="section-head">
+            <span class="section-num">2</span>
+            <h2>Data Accessed &amp; Android Permissions</h2>
+        </div>
+        <p>NotiVault requests only the Android permissions strictly necessary to perform its core user-initiated features, always under your explicit control:</p>
+        <ul>
+            <li><strong>Notification Access (<code>BIND_NOTIFICATION_LISTENER_SERVICE</code> — Required):</strong> Used locally to archive incoming notifications, organize messages by contact or group (Ghost Mode), detect messages deleted by the sender, evaluate Keyword Radar matches, and trigger Custom Sound &amp; Vibration rules.</li>
+            <li><strong>Usage Access (<code>PACKAGE_USAGE_STATS</code> — Optional):</strong> Used solely to inspect the momentary foreground app locally so NotiVault can distinguish whether a notification disappeared because you opened the chat app or because the sender deleted the message, and to suppress custom chimes while you are actively inside that app. Your app usage history is never stored, profiled, or shared.</li>
+            <li><strong>Android Folder Access — Storage Access Framework / SAF (Optional):</strong> NotiVault does <strong>not</strong> request broad storage permissions (<code>MANAGE_EXTERNAL_STORAGE</code> or <code>READ_MEDIA_*</code>). For Media Vault, it accesses only the specific folder(s) you explicitly select via Android’s official Storage Access Framework (SAF). Embedded notification image previews may also be cached inside private app storage without extra storage permissions.</li>
+            <li><strong>Post Notifications (<code>POST_NOTIFICATIONS</code> — Optional):</strong> Used to display instant local alerts when one of your tracked Keyword Radar terms appears, and—when enabled—a privacy-safe status-bar alert when a deleted message is captured (without exposing message content or sender names).</li>
+            <li><strong>Vibration (<code>VIBRATE</code>) &amp; System Sound Picker:</strong> Used to play custom haptic rhythms and synthesized or user-selected device notification tones (via Android’s official <code>RingtoneManager</code> picker, without storage permissions) for VIP contacts, Keyword Radar, or deleted message alerts.</li>
+            <li><strong>Boot &amp; Background Continuity (<code>RECEIVE_BOOT_COMPLETED</code> / <code>WAKE_LOCK</code>):</strong> Used to restore the local notification listener cleanly after your device restarts so continuous archiving continues without interruption.</li>
+            <li><strong>Biometric Unlock (Optional — System Prompt):</strong> When enabled for Secret Vault, authentication is handled directly by Android’s secure system biometric prompt. NotiVault never accesses or stores your fingerprint or facial biometric data.</li>
+            <li><strong>App Icon &amp; Label Resolution (<code>LAUNCHER</code> Package Queries):</strong> Used strictly on-device to display the correct app icon and name next to each captured notification. Your installed application list is never collected, analyzed, or transmitted.</li>
+        </ul>
+    </section>
+
+    <section class="section-card">
+        <div class="section-head">
+            <span class="section-num">3</span>
+            <h2>How Your Data Is Used</h2>
+        </div>
+        <p>All data accessed on your device is processed exclusively locally to power the features you enable:</p>
+        <ul>
+            <li><strong>Deleted Messages &amp; Ghost Chats:</strong> Organize captured notifications by contact or group, view messages without triggering read receipts, and display recovered deleted messages.</li>
+            <li><strong>Notification Vault:</strong> Categorize banking, delivery, one-time passcode (OTP), and system notifications in a searchable local timeline.</li>
+            <li><strong>Media Vault:</strong> Temporarily stage incoming photos, videos, voice notes, and documents from user-approved SAF folders for up to 72 hours (within a bounded local quota) for unseen preview, and move them to Recovered if deleted by the sender.</li>
+            <li><strong>Secret Vault:</strong> Protect selected chats behind a locally hashed 4-digit PIN (and optional system biometric unlock) and hide them from main lists, analytics, Keyword Radar, and Custom Alerts.</li>
+            <li><strong>Chat &amp; Deletion Analytics:</strong> Compute weekly and monthly activity and deletion insights purely from your local SQLite database.</li>
+            <li><strong>Keyword Radar &amp; Custom Sound/Vibration:</strong> Trigger local instant alerts, built-in studio chimes, selected system ringtones, and haptic rhythms for your configured rules.</li>
+        </ul>
+    </section>
+
+    <section class="section-card">
+        <div class="section-head">
+            <span class="section-num">4</span>
+            <h2>Data Storage &amp; Security</h2>
+        </div>
+        <p>All notification logs, chat histories, recovered media files, Secret Vault PIN hashes, keyword rules, and custom alert settings are stored <strong>100% locally</strong> inside your device’s sandboxed private app storage (local SQLite database and private directories).</p>
+        <p>2BApps operates <strong>no external server, cloud database, or backend API</strong> that collects, syncs, or accesses your notifications, messages, or media. Additionally, Android cloud auto-backup is explicitly disabled (<code>allowBackup="false"</code>) to ensure your private archive is never automatically uploaded to external cloud backups, and optional Screen Privacy (<code>FLAG_SECURE</code>) protects your vault from screenshots and recents previews.</p>
+    </section>
+
+    <section class="section-card">
+        <div class="section-head">
+            <span class="section-num">5</span>
+            <h2>Data Sharing</h2>
+        </div>
+        <p>We do <strong>not</strong> sell, rent, trade, or share your personal data, notification contents, messages, media files, or contacts with any third party.</p>
+        <p>Media files or exported chat transcripts leave NotiVault’s private storage only when you explicitly tap “Save”, “Export”, or “Share”, using Android’s standard MediaStore or FileProvider system chooser to send the file to the destination you choose.</p>
+    </section>
+
+    <section class="section-card">
+        <div class="section-head">
+            <span class="section-num">6</span>
+            <h2>Third-Party Services, Purchases &amp; Advertising</h2>
+        </div>
+        <ul>
+            <li><strong>Zero Tracking &amp; Zero Ads in Current Release:</strong> The current release of NotiVault (v1.0) does not integrate any third-party advertising SDKs, analytics trackers, or external crash/telemetry upload services, and transmits zero user data off your device.</li>
+            <li><strong>Google Play Billing (Optional Future PRO Upgrades):</strong> If optional PRO subscriptions or one-time upgrades are offered in future releases, payments are processed solely by Google Play. 2BApps never receives or stores your payment card or financial details.</li>
+            <li><strong>Advertising Services (Future Free-Tier Notice):</strong> If standard third-party advertising (such as Google AdMob) is introduced in the free tier in a future update, this Privacy Policy and the Google Play Data Safety section will be updated beforehand. Even in that event, your private notifications, messages, and media will never be accessed by or shared with any advertising network.</li>
+        </ul>
+    </section>
+
+    <section class="section-card">
+        <div class="section-head">
+            <span class="section-num">7</span>
+            <h2>Data Retention, Deletion &amp; Your Rights</h2>
+        </div>
+        <p>You maintain complete ownership and immediate control over all data stored on your device:</p>
+        <ul>
+            <li>Permanently delete any individual message, conversation, notification log, recovered media file, connected SAF folder, keyword rule, or custom alert directly inside the App at any time.</li>
+            <li>Temporary unseen media previews are automatically pruned after 72 hours, or can be cleared immediately with one tap inside Media Vault.</li>
+            <li>Revoke any granted permission (Notification Access, Usage Access, SAF folder access, Post Notifications) at any time via Android System Settings.</li>
+            <li>Uninstalling NotiVault or selecting “Clear storage / Clear data” in Android App Settings permanently and irreversibly erases all locally stored records.</li>
+        </ul>
+        <div class="callout">
+            <strong>Account &amp; Remote Data Deletion Note:</strong> NotiVault does not require user accounts and stores zero personal data on external servers. Deleting data inside the App or uninstalling NotiVault removes 100% of your data immediately.
+        </div>
+    </section>
+
+    <section class="section-card">
+        <div class="section-head">
+            <span class="section-num">8</span>
+            <h2>Children’s Privacy</h2>
+        </div>
+        <p>NotiVault is not directed to children under the age of 13 (or the applicable age of digital consent in your jurisdiction). We do not knowingly collect personal information from children. If you believe a child’s privacy may be affected, please contact us immediately.</p>
+    </section>
+
+    <section class="section-card">
+        <div class="section-head">
+            <span class="section-num">9</span>
+            <h2>Changes to This Policy</h2>
+        </div>
+        <p>We may update this Privacy Policy periodically to reflect new features, security enhancements, or legal and Google Play policy requirements. Any updates will be published on this page and inside the App with a revised “Last Updated” date. Continued use of NotiVault after changes take effect constitutes acceptance of the revised policy.</p>
+    </section>
+
+    <section class="section-card contact-card">
+        <div class="section-head">
+            <span class="section-num">10</span>
+            <h2>Contact Us</h2>
+        </div>
+        <p>If you have any questions, concerns, or privacy requests regarding NotiVault or this Privacy Policy, please contact the <strong>2BApps</strong> team directly:</p>
+        <a href="mailto:contact.2bapps@gmail.com?subject=NotiVault%20Privacy%20Policy" class="contact-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/>
+            </svg>
+            contact.2bapps@gmail.com
+        </a>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 2BApps • NotiVault. All rights reserved.</p>
+    <div class="footer-links">
+        <a href="./index.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Use</a>
+        <a href="https://play.google.com/store/apps/details?id=com.twobapps.notivault" target="_blank" rel="noopener noreferrer">Google Play</a>
+        <a href="mailto:contact.2bapps@gmail.com">Contact</a>
+    </div>
+</footer>
+</body>
+</html>
